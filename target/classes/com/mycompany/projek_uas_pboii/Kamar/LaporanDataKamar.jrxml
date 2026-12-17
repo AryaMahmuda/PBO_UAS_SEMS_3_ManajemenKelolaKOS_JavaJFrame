@@ -1,0 +1,100 @@
+<!-- Created with Jaspersoft Studio version 7.0.8.final using JasperReports Library version 7.0.8-6f896111 -->
+<jasperReport name="LaporanDataKamar" language="java" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="db2b2321-58bd-4a3d-898e-4a88dba7a4d8">
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="One Empty Record"/>
+	<parameter name="INFO_FILTER" class="java.lang.String"/>
+	<field name="kodeBangunan" class="java.lang.String"/>
+	<field name="nomorKamar" class="java.lang.String"/>
+	<field name="fasilitas" class="java.lang.String"/>
+	<field name="hargaBulanan" class="java.lang.Integer"/>
+	<field name="statusKamar" class="java.lang.String"/>
+	<background splitType="Stretch"/>
+	<title height="115" splitType="Stretch">
+		<element kind="staticText" uuid="9b0ebb05-ca97-46a3-9a4e-2033e75930ee" x="0" y="0" width="555" height="30" fontName="Arial" fontSize="19.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[LAPAK KOS]]></text>
+		</element>
+		<element kind="staticText" uuid="47c002e8-77c3-4747-a549-4e5974f57d50" x="0" y="32" width="555" height="26" fontName="Arial" fontSize="15.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Laporan Data Kamar]]></text>
+		</element>
+		<element kind="textField" uuid="99d92238-28d8-4dba-a7fc-640ddbd64ae8" x="0" y="75" width="390" height="25" fontName="Arial" fontSize="10.0" blankWhenNull="true" hTextAlign="Left" vTextAlign="Middle">
+			<expression><![CDATA[$P{INFO_FILTER}]]></expression>
+		</element>
+		<element kind="textField" uuid="ee8b65ab-5525-4fe5-8d40-f84016ddfd8e" x="395" y="75" width="160" height="25" fontName="Arial" fontSize="10.0" pattern="dd MMMMM yyyy" hTextAlign="Right" vTextAlign="Middle">
+			<expression><![CDATA[new java.util.Date()]]></expression>
+		</element>
+		<property name="com.jaspersoft.studio.unit.height" value="px"/>
+	</title>
+	<columnHeader height="30" splitType="Stretch">
+		<element kind="staticText" uuid="d90289d2-7daf-43ee-846b-df3e97b1b3a5" mode="Opaque" x="0" y="0" width="75" height="30" backcolor="#E6F4FA" fontName="Arial" fontSize="10.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[KODE]]></text>
+			<box>
+				<pen lineWidth="0.5"/>
+			</box>
+		</element>
+		<element kind="staticText" uuid="c23ff5a5-f1f5-4a00-9f18-977185883f38" mode="Opaque" x="75" y="0" width="100" height="30" backcolor="#E6F4FA" fontName="Arial" fontSize="10.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[NOMOR KAMAR]]></text>
+			<box>
+				<pen lineWidth="0.5"/>
+			</box>
+		</element>
+		<element kind="staticText" uuid="317f8438-657d-46b9-96c9-ff7e4c9a28a9" mode="Opaque" x="175" y="0" width="140" height="30" backcolor="#E6F4FA" fontName="Arial" fontSize="10.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[FASILITAS]]></text>
+			<box>
+				<pen lineWidth="0.5"/>
+			</box>
+		</element>
+		<element kind="staticText" uuid="473f85b5-3ceb-4219-8895-e2fd3841cb65" mode="Opaque" x="315" y="0" width="130" height="30" backcolor="#E6F4FA" fontName="Arial" fontSize="10.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[HARGA BULANAN]]></text>
+			<box>
+				<pen lineWidth="0.5"/>
+			</box>
+		</element>
+		<element kind="staticText" uuid="18fd6bac-ac71-4475-80b8-46d310644557" mode="Opaque" x="445" y="0" width="110" height="30" backcolor="#E6F4FA" fontName="Arial" fontSize="10.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[STATUS]]></text>
+			<box>
+				<pen lineWidth="0.5"/>
+			</box>
+		</element>
+		<property name="com.jaspersoft.studio.unit.height" value="px"/>
+	</columnHeader>
+	<detail>
+		<band height="28" splitType="Stretch">
+			<element kind="textField" uuid="40e60096-3bff-43c8-a9b0-ae089b1675de" x="0" y="0" width="75" height="28" fontName="Arial" fontSize="10.0" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{kodeBangunan}]]></expression>
+				<box>
+					<pen lineWidth="0.5"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="79231be9-11f2-4e34-8d0f-48903b8a2f4a" x="75" y="0" width="100" height="28" fontName="Arial" fontSize="10.0" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{nomorKamar}]]></expression>
+				<box>
+					<pen lineWidth="0.5"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="a3e8169e-3044-4998-95ca-d53b8f0667ba" x="175" y="0" width="140" height="28" fontName="Arial" fontSize="10.0" hTextAlign="Left" vTextAlign="Middle">
+				<expression><![CDATA[$F{fasilitas}]]></expression>
+				<box leftPadding="6" rightPadding="6">
+					<pen lineWidth="0.5"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="add1e364-94d9-4f5e-aaee-7c00f589ac10" x="315" y="0" width="130" height="28" fontName="Arial" fontSize="10.0" pattern="Rp #,##0" hTextAlign="Right" vTextAlign="Middle">
+				<expression><![CDATA[$F{hargaBulanan}]]></expression>
+				<box leftPadding="6" rightPadding="6">
+					<pen lineWidth="0.5"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="42c9aa11-75c5-43dc-a117-9d2ec914d0f6" x="445" y="0" width="110" height="28" fontName="Arial" fontSize="10.0" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{statusKamar}]]></expression>
+				<box>
+					<pen lineWidth="0.5"/>
+				</box>
+			</element>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+		</band>
+	</detail>
+	<summary height="40" splitType="Stretch">
+		<element kind="textField" uuid="7a6b2f10-3c4e-4b8d-9a12-5e3f8a9c1b2d" x="0" y="10" width="555" height="25" fontName="Arial" fontSize="10.0" bold="true" hTextAlign="Right" vTextAlign="Middle">
+			<expression><![CDATA["Total Data Kamar : " + $V{REPORT_COUNT} + " Kamar"]]></expression>
+		</element>
+		<property name="com.jaspersoft.studio.unit.height" value="px"/>
+	</summary>
+</jasperReport>

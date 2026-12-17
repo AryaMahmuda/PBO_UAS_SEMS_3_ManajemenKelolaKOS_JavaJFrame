@@ -1,0 +1,165 @@
+<!-- Created with Jaspersoft Studio version 7.0.8.final using JasperReports Library version 7.0.8-6f896111  -->
+<jasperReport name="LaporanDataPembayaran" language="java" columnCount="1" pageWidth="842" pageHeight="595" orientation="Landscape" columnWidth="802" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="04e6dbcc-bd20-4c0c-8297-644bb99f2f96">
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="One Empty Record"/>
+	<property name="com.jaspersoft.studio.unit." value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.pageHeight" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.pageWidth" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.topMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.bottomMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.leftMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.rightMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.columnWidth" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.columnSpacing" value="pixel"/>
+	<parameter name="INFO_FILTER" class="java.lang.String"/>
+	<query language="sql"><![CDATA[]]></query>
+	<field name="nik" class="java.lang.String"/>
+	<field name="namaPenyewa" class="java.lang.String"/>
+	<field name="nomorKamar" class="java.lang.String"/>
+	<field name="tglJatuhTempo" class="java.lang.String"/>
+	<field name="periode" class="java.lang.String"/>
+	<field name="nominalBayar" class="java.lang.Integer"/>
+	<field name="statusBayar" class="java.lang.String"/>
+	<field name="statusSewa" class="java.lang.String"/>
+	<variable name="TOTAL_PEMASUKAN" calculation="Sum" class="java.lang.Integer">
+		<expression><![CDATA[$F{nominalBayar}]]></expression>
+	</variable>
+	<background splitType="Stretch"/>
+	<title height="105" splitType="Stretch">
+		<element kind="staticText" uuid="14ac2255-3384-47c5-9287-3707809a2e70" x="0" y="0" width="802" height="28" forecolor="#1E293B" fontName="Arial" fontSize="20.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[LAPAK KOS]]></text>
+		</element>
+		<element kind="staticText" uuid="8b0479fa-aac1-4724-9c3e-b5ee26b0676b" x="0" y="28" width="802" height="22" forecolor="#475569" fontName="Arial" fontSize="14.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Laporan Data Pembayaran Sewa Kos]]></text>
+		</element>
+		<element kind="line" uuid="a1b2c3d4-1111-2222-3333-444455556666" x="0" y="56" width="802" height="1">
+			<pen lineWidth="1.5" lineColor="#05B9F5"/>
+		</element>
+		<element kind="textField" uuid="679ba733-6e30-4594-bcd0-04bfd54d4af0" x="0" y="68" width="560" height="24" forecolor="#334155" fontName="Arial" fontSize="10.0" blankWhenNull="true" hTextAlign="Left" vTextAlign="Middle">
+			<expression><![CDATA[$P{INFO_FILTER}]]></expression>
+		</element>
+		<element kind="textField" uuid="176e1b76-a538-4c57-ab21-cf8c1b9acd53" x="562" y="68" width="240" height="24" forecolor="#334155" fontName="Arial" fontSize="10.0" pattern="'Tanggal Cetak : 'dd MMMM yyyy" hTextAlign="Right" vTextAlign="Middle">
+			<expression><![CDATA[new java.util.Date()]]></expression>
+		</element>
+	</title>
+	<columnHeader height="32" splitType="Stretch">
+		<element kind="staticText" uuid="16d29dec-1e08-4b20-96b5-2f316153e85d" mode="Opaque" x="0" y="0" width="95" height="32" forecolor="#FFFFFF" backcolor="#1E293B" fontName="Arial" fontSize="10.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<box>
+				<pen lineWidth="0.75" lineColor="#94A3B8"/>
+			</box>
+			<text><![CDATA[NIK]]></text>
+		</element>
+		<element kind="staticText" uuid="16fe4def-3342-4918-87f3-eac90d8659d9" mode="Opaque" x="95" y="0" width="145" height="32" forecolor="#FFFFFF" backcolor="#1E293B" fontName="Arial" fontSize="10.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<box>
+				<pen lineWidth="0.75" lineColor="#94A3B8"/>
+			</box>
+			<text><![CDATA[NAMA PENYEWA]]></text>
+		</element>
+		<element kind="staticText" uuid="01721f18-5ffa-4a1c-94ee-fcc7ce1a3738" mode="Opaque" x="240" y="0" width="58" height="32" forecolor="#FFFFFF" backcolor="#1E293B" fontName="Arial" fontSize="10.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<box>
+				<pen lineWidth="0.75" lineColor="#94A3B8"/>
+			</box>
+			<text><![CDATA[KAMAR]]></text>
+		</element>
+		<element kind="staticText" uuid="717719e7-83da-40b7-9a2e-11722865d955" mode="Opaque" x="298" y="0" width="94" height="32" forecolor="#FFFFFF" backcolor="#1E293B" fontName="Arial" fontSize="10.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<box>
+				<pen lineWidth="0.75" lineColor="#94A3B8"/>
+			</box>
+			<text><![CDATA[JATUH TEMPO]]></text>
+		</element>
+		<element kind="staticText" uuid="1a30a4a7-e250-4e34-8757-5890541aa622" mode="Opaque" x="392" y="0" width="135" height="32" forecolor="#FFFFFF" backcolor="#1E293B" fontName="Arial" fontSize="10.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<box>
+				<pen lineWidth="0.75" lineColor="#94A3B8"/>
+			</box>
+			<text><![CDATA[PERIODE]]></text>
+		</element>
+		<element kind="staticText" uuid="5c7a8316-3e50-42da-a839-64277bb62506" mode="Opaque" x="527" y="0" width="115" height="32" forecolor="#FFFFFF" backcolor="#1E293B" fontName="Arial" fontSize="10.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<box>
+				<pen lineWidth="0.75" lineColor="#94A3B8"/>
+			</box>
+			<text><![CDATA[NOMINAL BAYAR]]></text>
+		</element>
+		<element kind="staticText" uuid="7ecc7f81-93ab-43d3-a942-b7a68032c46f" mode="Opaque" x="642" y="0" width="85" height="32" forecolor="#FFFFFF" backcolor="#1E293B" fontName="Arial" fontSize="10.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<box>
+				<pen lineWidth="0.75" lineColor="#94A3B8"/>
+			</box>
+			<text><![CDATA[STATUS BAYAR]]></text>
+		</element>
+		<element kind="staticText" uuid="1cc89ad8-9f8b-467f-ad2b-78d6550a597a" mode="Opaque" x="727" y="0" width="75" height="32" forecolor="#FFFFFF" backcolor="#1E293B" fontName="Arial" fontSize="10.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<box>
+				<pen lineWidth="0.75" lineColor="#94A3B8"/>
+			</box>
+			<text><![CDATA[STATUS SEWA]]></text>
+		</element>
+	</columnHeader>
+	<detail>
+		<band height="28" splitType="Stretch">
+			<element kind="textField" uuid="334cbe1a-0b31-4b09-860b-caccfb956651" x="0" y="0" width="95" height="28" fontName="Arial" fontSize="9.5" textAdjust="StretchHeight" hTextAlign="Center" vTextAlign="Middle">
+				<box leftPadding="4" rightPadding="4">
+					<pen lineWidth="0.75" lineColor="#CBD5E1"/>
+				</box>
+				<expression><![CDATA[$F{nik}]]></expression>
+			</element>
+			<element kind="textField" uuid="498b191d-d4bb-448a-b640-7ad08841349b" x="95" y="0" width="145" height="28" fontName="Arial" fontSize="9.5" textAdjust="StretchHeight" hTextAlign="Left" vTextAlign="Middle">
+				<box leftPadding="6" rightPadding="4">
+					<pen lineWidth="0.75" lineColor="#CBD5E1"/>
+				</box>
+				<expression><![CDATA[$F{namaPenyewa}]]></expression>
+			</element>
+			<element kind="textField" uuid="931a8351-42a7-4202-9c41-f6252fac0541" x="240" y="0" width="58" height="28" fontName="Arial" fontSize="9.5" textAdjust="StretchHeight" hTextAlign="Center" vTextAlign="Middle">
+				<box leftPadding="4" rightPadding="4">
+					<pen lineWidth="0.75" lineColor="#CBD5E1"/>
+				</box>
+				<expression><![CDATA[$F{nomorKamar}]]></expression>
+			</element>
+			<element kind="textField" uuid="e4bafe7b-d582-4917-a3b3-7b5c52beef53" x="298" y="0" width="94" height="28" fontName="Arial" fontSize="9.5" textAdjust="StretchHeight" hTextAlign="Center" vTextAlign="Middle">
+				<box leftPadding="4" rightPadding="4">
+					<pen lineWidth="0.75" lineColor="#CBD5E1"/>
+				</box>
+				<expression><![CDATA[$F{tglJatuhTempo}]]></expression>
+			</element>
+			<element kind="textField" uuid="825d0ac5-0afd-4c32-b453-5ea9eff43cfd" x="392" y="0" width="135" height="28" fontName="Arial" fontSize="9.5" textAdjust="StretchHeight" hTextAlign="Left" vTextAlign="Middle">
+				<box leftPadding="6" rightPadding="4">
+					<pen lineWidth="0.75" lineColor="#CBD5E1"/>
+				</box>
+				<expression><![CDATA[$F{periode}]]></expression>
+			</element>
+			<element kind="textField" uuid="3dc03ef3-f364-4d89-9935-c50ae38b7e00" x="527" y="0" width="115" height="28" fontName="Arial" fontSize="9.5" pattern="'Rp '#,##0" textAdjust="StretchHeight" hTextAlign="Right" vTextAlign="Middle">
+				<box leftPadding="4" rightPadding="6">
+					<pen lineWidth="0.75" lineColor="#CBD5E1"/>
+				</box>
+				<expression><![CDATA[$F{nominalBayar}]]></expression>
+			</element>
+			<element kind="textField" uuid="639565b2-9513-4334-ade9-b9b6d7291fae" x="642" y="0" width="85" height="28" fontName="Arial" fontSize="9.5" bold="true" textAdjust="StretchHeight" hTextAlign="Center" vTextAlign="Middle">
+				<box leftPadding="4" rightPadding="4">
+					<pen lineWidth="0.75" lineColor="#CBD5E1"/>
+				</box>
+				<expression><![CDATA[$F{statusBayar}]]></expression>
+			</element>
+			<element kind="textField" uuid="a82b7a35-1a44-4649-bd36-8ddf85b12089" x="727" y="0" width="75" height="28" fontName="Arial" fontSize="9.5" textAdjust="StretchHeight" hTextAlign="Center" vTextAlign="Middle">
+				<box leftPadding="4" rightPadding="4">
+					<pen lineWidth="0.75" lineColor="#CBD5E1"/>
+				</box>
+				<expression><![CDATA[$F{statusSewa}]]></expression>
+			</element>
+		</band>
+	</detail>
+	<pageFooter height="24" splitType="Stretch">
+		<element kind="textField" uuid="b1b2b3b4-0001-0002-0003-000400050006" x="602" y="4" width="200" height="20" forecolor="#64748B" fontName="Arial" fontSize="9.0" hTextAlign="Right" vTextAlign="Middle">
+			<expression><![CDATA["Halaman " + $V{PAGE_NUMBER}]]></expression>
+		</element>
+	</pageFooter>
+	<summary height="64" splitType="Stretch">
+		<element kind="textField" uuid="52369135-bfe0-47b4-95f7-b0ab095a7154" mode="Opaque" x="527" y="10" width="275" height="24" backcolor="#F1F5F9" fontName="Arial" fontSize="10.0" bold="true" hTextAlign="Right" vTextAlign="Middle">
+			<box leftPadding="8" rightPadding="8">
+				<pen lineWidth="0.75" lineColor="#CBD5E1"/>
+			</box>
+			<expression><![CDATA["Total Transaksi : " + $V{REPORT_COUNT} + " Transaksi"]]></expression>
+		</element>
+		<element kind="textField" uuid="3fd98137-1a0c-46fa-87a4-048941acf4f1" mode="Opaque" x="527" y="34" width="275" height="26" forecolor="#FFFFFF" backcolor="#1E293B" fontName="Arial" fontSize="11.0" bold="true" hTextAlign="Right" vTextAlign="Middle">
+			<box leftPadding="8" rightPadding="8">
+				<pen lineWidth="0.75" lineColor="#1E293B"/>
+			</box>
+			<expression><![CDATA["Total Pemasukan : Rp " + new java.text.DecimalFormat("#,##0").format($V{TOTAL_PEMASUKAN} != null ? $V{TOTAL_PEMASUKAN} : 0)]]></expression>
+		</element>
+	</summary>
+</jasperReport>

@@ -1,0 +1,137 @@
+<!-- Created with Jaspersoft Studio version 7.0.8.final using JasperReports Library version 7.0.8-6f896111  -->
+<jasperReport name="DataLaporanPenyewa" language="java" columnCount="1" pageWidth="842" pageHeight="595" orientation="Landscape" columnWidth="802" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="7f5e4164-f40d-4ddb-99c8-02db33f144fd">
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="One Empty Record"/>
+	<property name="com.jaspersoft.studio.unit." value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.pageHeight" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.pageWidth" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.topMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.bottomMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.leftMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.rightMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.columnWidth" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.columnSpacing" value="pixel"/>
+	<parameter name="INFO_FILTER" class="java.lang.String"/>
+	<query language="sql"><![CDATA[]]></query>
+	<field name="nik" class="java.lang.String"/>
+	<field name="namaLengkap" class="java.lang.String"/>
+	<field name="noWa" class="java.lang.String"/>
+	<field name="kontakDarurat" class="java.lang.String"/>
+	<field name="statusAktivitas" class="java.lang.String"/>
+	<field name="alamatAsal" class="java.lang.String"/>
+	<background splitType="Stretch"/>
+	<title height="118" splitType="Stretch">
+		<element kind="staticText" uuid="b77d6738-2d4f-4d7f-b419-1df392ad01d6" x="311" y="0" width="180" height="30" fontName="Arial" fontSize="19.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[LAPAK KOS]]></text>
+		</element>
+		<element kind="staticText" uuid="a5ee2738-0654-4799-a520-07fce13b4095" x="281" y="34" width="240" height="30" fontName="Arial" fontSize="16.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Laporan Data Penyewa]]></text>
+		</element>
+		<element kind="textField" uuid="67d7526d-3012-41cc-a639-ad9b9422f70f" x="0" y="78" width="640" height="30" fontName="Arial" fontSize="12.0" hTextAlign="Left" vTextAlign="Middle">
+			<expression><![CDATA[$P{INFO_FILTER}]]></expression>
+		</element>
+		<element kind="textField" uuid="accffde5-7712-44e6-8777-6b7c51a1e8ae" x="650" y="78" width="152" height="30" fontName="Arial" fontSize="12.0" pattern="MMMMM dd, yyyy" hTextAlign="Right" vTextAlign="Middle">
+			<expression><![CDATA[new java.util.Date()]]></expression>
+		</element>
+		<property name="com.jaspersoft.studio.unit.height" value="px"/>
+	</title>
+	<pageHeader height="12" splitType="Stretch"/>
+	<columnHeader height="36" splitType="Stretch">
+		<element kind="staticText" uuid="5c1bc041-e86f-4b84-8898-36e14ea7e2b6" x="0" y="0" width="110" height="36" backcolor="#6C6ED9" fontName="Arial" fontSize="11.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<property name="com.jaspersoft.studio.unit.y" value="px"/>
+			<box>
+				<pen lineWidth="1.0"/>
+			</box>
+			<text><![CDATA[NIK]]></text>
+		</element>
+		<element kind="staticText" uuid="8cb18b1b-0492-4283-8474-a4b4f3b2f0e1" x="110" y="0" width="190" height="36" backcolor="#6C6ED9" fontName="Arial" fontSize="11.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<property name="com.jaspersoft.studio.unit.y" value="px"/>
+			<box>
+				<pen lineWidth="1.0"/>
+			</box>
+			<text><![CDATA[NAMA LENGKAP]]></text>
+		</element>
+		<element kind="staticText" uuid="709ad3aa-aae3-4235-9833-fe403017ca1b" x="300" y="0" width="89" height="36" backcolor="#6C6ED9" fontName="Arial" fontSize="11.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<property name="com.jaspersoft.studio.unit.y" value="px"/>
+			<box>
+				<pen lineWidth="1.0"/>
+			</box>
+			<text><![CDATA[NO WHATSAPP]]></text>
+		</element>
+		<element kind="staticText" uuid="3efefd35-e1ee-4447-a671-19d3fe43c884" x="389" y="0" width="101" height="36" backcolor="#6C6ED9" fontName="Arial" fontSize="11.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<property name="com.jaspersoft.studio.unit.y" value="px"/>
+			<box>
+				<pen lineWidth="1.0"/>
+			</box>
+			<text><![CDATA[KONTAK DARURAT]]></text>
+		</element>
+		<element kind="staticText" uuid="4b8d9af2-60a7-4983-b4c4-cd8f139cae99" x="491" y="0" width="85" height="36" backcolor="#6C6ED9" fontName="Arial" fontSize="11.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<property name="com.jaspersoft.studio.unit.y" value="px"/>
+			<box>
+				<pen lineWidth="1.0"/>
+			</box>
+			<text><![CDATA[AKTIVITAS]]></text>
+		</element>
+		<element kind="staticText" uuid="937f6b1a-d516-4573-acb2-3eabfb480889" x="576" y="0" width="225" height="36" backcolor="#6C6ED9" fontName="Arial" fontSize="11.0" bold="true" hTextAlign="Center" vTextAlign="Middle">
+			<property name="com.jaspersoft.studio.unit.y" value="px"/>
+			<box>
+				<pen lineWidth="1.0"/>
+			</box>
+			<text><![CDATA[ALAMAT]]></text>
+		</element>
+		<property name="com.jaspersoft.studio.unit.height" value="px"/>
+	</columnHeader>
+	<detail>
+		<band height="32" splitType="Stretch">
+			<element kind="textField" uuid="f6bc4f87-7cf0-4540-ad4f-4ac197c8ad6d" x="0" y="0" width="110" height="32" fontName="Arial" fontSize="11.0" hTextAlign="Center" vTextAlign="Middle">
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="e14d09dc-f0a5-4ff5-bb2d-72626d88c473"/>
+				<box leftPadding="4" rightPadding="4">
+					<pen lineWidth="1.0"/>
+				</box>
+				<expression><![CDATA[$F{nik}]]></expression>
+			</element>
+			<element kind="textField" uuid="4ff57030-cd10-492e-8642-80c6e6b9c861" x="110" y="0" width="190" height="32" fontName="Arial" fontSize="11.0" hTextAlign="Left" vTextAlign="Middle">
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="0a71bcdb-dda6-4b73-852c-cd72cadac236"/>
+				<box leftPadding="6" rightPadding="6">
+					<pen lineWidth="1.0"/>
+				</box>
+				<expression><![CDATA[$F{namaLengkap}]]></expression>
+			</element>
+			<element kind="textField" uuid="7a70ad4b-5dd7-4313-b0e1-d92418edd66f" x="300" y="0" width="89" height="32" fontName="Arial" fontSize="11.0" hTextAlign="Center" vTextAlign="Middle">
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="fd26573d-9ebb-4f05-b17f-7055090aa7cc"/>
+				<box leftPadding="4" rightPadding="4">
+					<pen lineWidth="1.0"/>
+				</box>
+				<expression><![CDATA[$F{noWa}]]></expression>
+			</element>
+			<element kind="textField" uuid="0f0c4cc3-bcc6-4db2-8d66-27af6f6409c3" x="389" y="0" width="101" height="32" fontName="Arial" fontSize="11.0" hTextAlign="Center" vTextAlign="Middle">
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="b32b3120-fedc-4f48-8e57-fa15be386e8a"/>
+				<box leftPadding="4" rightPadding="4">
+					<pen lineWidth="1.0"/>
+				</box>
+				<expression><![CDATA[$F{kontakDarurat}]]></expression>
+			</element>
+			<element kind="textField" uuid="383be03f-e86c-4d35-b15d-e376dec0e33c" x="491" y="0" width="85" height="32" fontName="Arial" fontSize="11.0" hTextAlign="Center" vTextAlign="Middle">
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="b6edfd5c-ede1-4543-8739-63e06a0489aa"/>
+				<box leftPadding="4" rightPadding="4">
+					<pen lineWidth="1.0"/>
+				</box>
+				<expression><![CDATA[$F{statusAktivitas}]]></expression>
+			</element>
+			<element kind="textField" uuid="d5f32391-86b2-4e75-bfef-b0e3eb97a47a" x="576" y="0" width="225" height="32" fontName="Arial" fontSize="11.0" hTextAlign="Left" vTextAlign="Middle">
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="2a722618-7676-4c76-b813-334babb2b4bd"/>
+				<box leftPadding="6" rightPadding="6">
+					<pen lineWidth="1.0"/>
+				</box>
+				<expression><![CDATA[$F{alamatAsal}]]></expression>
+			</element>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+		</band>
+	</detail>
+	<columnFooter height="46" splitType="Stretch">
+		<element kind="textField" uuid="53bc4127-f1ae-4ce7-b853-0f4b4ed6d0d0" x="442" y="10" width="360" height="30" fontName="Arial" fontSize="12.0" hTextAlign="Right" vTextAlign="Middle">
+			<expression><![CDATA["Total Data Penyewa : " + $V{REPORT_COUNT} + " Orang"]]></expression>
+		</element>
+	</columnFooter>
+	<pageFooter height="28" splitType="Stretch"/>
+	<summary height="20" splitType="Stretch"/>
+</jasperReport>
